@@ -22,9 +22,8 @@ export default defineConfig([
         sourceType: "module",
       },
     },
-    plugins: ["react"],
     rules: {
-      "no-unused-vars": ["error", { varsIgnorePattern: "^[A-Z_]" }],
+      "no-unused-vars": ["error", { varsIgnorePattern: "^[A-Z_]", argsIgnorePattern: "^[A-Z_]" }],
     },
   },
 ]);

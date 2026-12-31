@@ -11,8 +11,9 @@ Este portfólio foi construído utilizando:
 
 - **React.js**
 - **Vite**
-- **Tailwind CSS**
-- **JavaScript / TypeScript**
+- **three.js** (modelos 3D em pixel art)
+- **GSAP** e **Lenis** (animações e rolagem)
+- **JavaScript** e **CSS**
 - **GitHub Pages** para deploy
 
 ---
