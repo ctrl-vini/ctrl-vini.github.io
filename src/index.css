@@ -64,7 +64,22 @@ body {
 }
 
 .hover-animation {
-  @apply hover:-translate-y-1 duration-200;
+  @apply hover:-translate-y-1 active:translate-y-0 active:scale-[0.97] transition-transform duration-150 active:duration-75;
+}
+
+/* Botão/link de ação padrão: a ação recomendada fica sempre no mesmo estilo
+   (efeito do padrão), para o usuário não precisar decidir qual escolher. */
+.btn-primary {
+  @apply bg-radial from-lavender to-royal;
+}
+
+.btn-secondary {
+  @apply border border-white/15 hover:bg-white/10;
+}
+
+/* Placeholder exibido enquanto uma imagem carrega (tela esqueleto). */
+.skeleton {
+  @apply animate-pulse bg-white/10;
 }
 
 .section-spacing {
