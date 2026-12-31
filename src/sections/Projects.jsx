@@ -122,7 +122,7 @@ const ProjectCard = ({ project, reversed }) => {
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className={`px-5 py-2 text-sm rounded-md hover-animation ${
+              className={`px-5 py-2 text-sm rounded-md whitespace-nowrap hover-animation ${
                 index === 0 ? "btn-primary" : "btn-secondary"
               }`}
             >

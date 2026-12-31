@@ -13,6 +13,12 @@ const validateField = (field, rawValue) => {
     return value.length < 2 ? "Digite seu nome completo." : "";
   }
   if (field === "email") {
+    if (!value) return "Digite seu e-mail.";
+    if (!value.includes("@")) return "Falta o @ no e-mail.";
+    const domain = value.split("@")[1];
+    if (!domain || !domain.includes(".")) {
+      return 'Falta algo depois do @, como ".com".';
+    }
     return EMAIL_REGEX.test(value) ? "" : "Digite um e-mail válido.";
   }
   if (field === "message") {
@@ -202,7 +208,7 @@ const Contact = () => {
           </div>
           <button
             type="submit"
-            className="w-full px-1 py-3 text-lg text-center rounded-md cursor-pointer hover-animation btn-primary"
+            className="w-full px-1 py-3 text-lg text-center rounded-md cursor-pointer whitespace-nowrap hover-animation btn-primary"
           >
             Enviar
           </button>

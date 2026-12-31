@@ -46,7 +46,7 @@ const Navbar = () => {
           </a>
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="flex cursor-pointer text-neutral-400 hover:text-white focus:outline-none sm:hidden"
+            className="flex rounded cursor-pointer text-neutral-400 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40 sm:hidden"
           >
             <img
               src={isOpen ? "assets/close.svg" : "assets/menu.svg"}

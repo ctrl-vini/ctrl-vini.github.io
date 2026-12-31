@@ -10,7 +10,7 @@ function HeroText() {
   return (
     <div className="z-10 mt-20 text-center md:mt-40 md:text-left rounded-3xl bg-clip-text">
       {/* Desktop view */}
-      <div className="flex-col hidden md:flex c-space">
+      <div className="flex-col hidden md:flex">
         <motion.h1
           className="text-4xl font-medium"
           variants={variants}

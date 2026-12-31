@@ -13,7 +13,7 @@ const About = () => {
         <div className="flex items-end grid-default-color grid-1">
           <img
             src="assets/coding-pov.png"
-            className="absolute scale-[1.75] -right-[5rem] -top=[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
+            className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
           ></img>
           <div className="z-10">
             <p className="headtext">Oi, me chamo Vinicius Alves</p>
@@ -29,7 +29,7 @@ const About = () => {
             ref={grid2container}
             className="flex items-center justify-center w-full h-full"
           >
-            <p className="flex items-end text-5xl text-gray-500">
+            <p className="flex items-end text-5xl text-neutral-500">
               CODE IS CRAFT
             </p>
             <Card
