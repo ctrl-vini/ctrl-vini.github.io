@@ -18,8 +18,8 @@ const About = () => {
           <div className="z-10">
             <p className="headtext">Oi, me chamo Vinicius Alves</p>
             <p className="subtext">
-              Nos últimos 4 anos, desenvolvi minhas habilidades em front-end e
-              back-end para entregar soluções de alta qualidade.
+              Em mais de 3 anos, desenvolvi minhas habilidades em mobile,
+              front-end e back-end para entregar soluções de alta qualidade.
             </p>
           </div>
           <div className="absolute inset-x-0 pointer-events-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
@@ -48,7 +48,7 @@ const About = () => {
               containerRef={grid2container}
             />
             <Card
-              text="NodeJS"
+              text="Angular"
               style={{ rotate: "-45deg", top: "55%", left: "0%" }}
               containerRef={grid2container}
             />
@@ -78,8 +78,8 @@ const About = () => {
           <div className="z-10 w-[50%]">
             <p className="headtext">Fuso Horário</p>
             <p className="subtext">
-              Estou em Marte! Mas aberto a trabalho remoto em qualquer lugar do
-              mundo.
+              Cabeça em Marte, corpo em São Paulo. Aberto a trabalho por aqui ou
+              remoto, em qualquer lugar do mundo.
             </p>
           </div>
           <figure className="absolute left-[30%] top-[10%]">
