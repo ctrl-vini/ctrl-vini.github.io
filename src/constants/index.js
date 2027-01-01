@@ -16,9 +16,11 @@ export const mySocials = [
 ];
 
 // `slug` vira o endereço da página, `theme` a cor e `shape` o modelo 3D.
+// `featured` coloca o projeto na página inicial.
 export const projects = [
   {
     slug: "gestao-una",
+    featured: true,
     theme: "una",
     shape: "celular",
     title: "Gestão UNA",
@@ -45,6 +47,7 @@ export const projects = [
   },
   {
     slug: "duckoder",
+    featured: true,
     theme: "duck",
     shape: "pato",
     title: "Duckoder",
@@ -63,7 +66,76 @@ export const projects = [
       { name: "Ler o artigo", href: "https://github.com/ctrl-vini/rdc-tcc" },
     ],
     preview: "window",
-    images: [{ src: "/assets/projects/duckoder.webp", alt: "Tela do Duckoder" }],
+    images: [
+      { src: "/assets/projects/duckoder.webp", alt: "Tela do Duckoder", width: 1290, height: 911 },
+    ],
+  },
+  {
+    slug: "smartconv",
+    theme: "conv",
+    shape: "certidao",
+    title: "SmartCONV",
+    tag: "Sistema web para prefeituras",
+    description:
+      "Reúne em um só lugar as certidões, os cadastros e os documentos de que uma prefeitura precisa para manter seus convênios.",
+    contents: [
+      "Automatizei fluxos com Selenium e PyAutoGUI, que passaram a rodar sem intervenção humana.",
+      "Os robôs buscam certidões e dados fiscais em sites do governo, como o TCE e o CAUC, e trazem tudo para o sistema.",
+      "Cada documento tem prazo, situação e histórico, do envio à aprovação, e cada função tem suas permissões.",
+    ],
+    technologies: ["Django", "Angular", "Selenium", "PyAutoGUI"],
+    links: [],
+    preview: "window",
+    images: [
+      {
+        src: "/assets/projects/smartconv-certidoes.webp",
+        alt: "Lista de certidões de convênio no SmartCONV, com situação e download",
+        width: 2044,
+        height: 1069,
+      },
+      {
+        src: "/assets/projects/smartconv-documentos.webp",
+        alt: "Documentos de um convênio no SmartCONV, com prazo, situação e status",
+        width: 1892,
+        height: 904,
+      },
+      {
+        src: "/assets/projects/smartconv-permissoes.webp",
+        alt: "Permissões de leitura e escrita por função no SmartCONV",
+        width: 2044,
+        height: 1110,
+      },
+    ],
+  },
+  {
+    slug: "smartedu",
+    theme: "edu",
+    shape: "capelo",
+    title: "SmartEDU",
+    tag: "Sistema web e mobile para prefeituras",
+    description: "Gestão educacional para prefeituras, com acesso pelo computador e pelo celular.",
+    contents: [
+      "Projetei e implementei APIs REST com Django.",
+      "Desenvolvi telas web em Angular e funcionalidades mobile em Flutter.",
+    ],
+    technologies: ["Django", "Flutter", "Angular"],
+    links: [],
+    preview: "window",
+    images: [
+      {
+        src: "/assets/projects/smartedu-login.webp",
+        alt: "Tela de login do SmartEDU no computador",
+        width: 1900,
+        height: 908,
+      },
+      {
+        src: "/assets/projects/smartedu-login-celular.webp",
+        alt: "Tela de login do SmartEDU no celular",
+        width: 922,
+        height: 1769,
+        phone: true,
+      },
+    ],
   },
 ];
 
@@ -80,15 +152,29 @@ export const projectList = [
     stack: "Python, FastAPI, Ollama",
     slug: "duckoder",
   },
-  { title: "SmartEDU", about: "Gestão educacional para prefeituras", stack: "Django, Flutter, Angular" },
-  { title: "SmartCONV", about: "Automação de convênios", stack: "Django, Angular, Selenium" },
+  {
+    title: "SmartCONV",
+    about: "Automação de convênios",
+    stack: "Django, Angular, Selenium",
+    slug: "smartconv",
+  },
+  {
+    title: "SmartEDU",
+    about: "Gestão educacional para prefeituras",
+    stack: "Django, Flutter, Angular",
+    slug: "smartedu",
+  },
   { title: "BelePass", about: "Agendamento de serviços de beleza", stack: "Flutter" },
   {
     title: "AcesseContábil",
     about: "Agendamento de consultoria contábil",
     stack: "Django, Flutter, Angular",
   },
-  { title: "AcessIF", about: "Controle de acesso a salas e laboratórios", stack: "Django, Flutter" },
+  {
+    title: "AcessIF",
+    about: "Controle de acesso a salas e laboratórios",
+    stack: "Django, Flutter",
+  },
 ];
 
 // `ref` é o rótulo no git log e `branch` desenha a experiência fora da linha principal.

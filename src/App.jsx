@@ -21,6 +21,8 @@ const pages = {
   "/projetos/": <Projects />,
   "/projetos/gestao-una/": <Project slug="gestao-una" />,
   "/projetos/duckoder/": <Project slug="duckoder" />,
+  "/projetos/smartconv/": <Project slug="smartconv" />,
+  "/projetos/smartedu/": <Project slug="smartedu" />,
   "/sobre/": <About />,
   "/contato/": <Contact />,
 };

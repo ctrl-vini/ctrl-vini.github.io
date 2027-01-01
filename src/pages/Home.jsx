@@ -54,11 +54,13 @@ const Intro = () => (
   </section>
 );
 
+const featured = projects.filter((project) => project.featured);
+
 const Deck = () => {
   const { navigate } = useSite();
   return (
     <section className="deck" aria-label="Projetos">
-      {projects.map((project) => {
+      {featured.map((project) => {
         const to = `/projetos/${project.slug}/`;
         return (
           <article className={`proj ${project.theme}`} key={project.slug}>

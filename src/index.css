@@ -168,10 +168,14 @@ h2 {
   opacity: 1;
   pointer-events: auto;
 }
-.top:has(+ .una) i {
+.top:has(+ .una) i,
+.top:has(+ .conv) i,
+.top:has(+ .edu) i {
   color: inherit;
 }
-.top:has(+ .una) nav a::after {
+.top:has(+ .una) nav a::after,
+.top:has(+ .conv) nav a::after,
+.top:has(+ .edu) nav a::after {
   background: #fff;
 }
 .top nav {
@@ -499,6 +503,12 @@ h2 {
 .duck {
   background: #e3b341;
   color: #0d1117;
+}
+.conv {
+  background: #1a7f37;
+}
+.edu {
+  background: #6639ba;
 }
 .shot {
   position: relative;
@@ -874,6 +884,12 @@ footer {
 .peek p.duck {
   background: #e3b341;
 }
+.peek p.conv {
+  background: #1a7f37;
+}
+.peek p.edu {
+  background: #6639ba;
+}
 .peek img {
   max-width: 84%;
   max-height: 250px;
@@ -949,6 +965,27 @@ footer {
   left: 50%;
   width: min(84%, 1180px);
   translate: -50% -50%;
+}
+.gal.stack {
+  height: auto;
+  display: grid;
+  justify-items: center;
+  gap: clamp(36px, 6vw, 90px);
+  padding-block: clamp(60px, 9vw, 140px);
+}
+.gal.stack .window {
+  position: static;
+  translate: none;
+}
+.gal .handset {
+  position: absolute;
+  right: max(2%, 50% - 750px);
+  bottom: clamp(24px, 4vw, 60px);
+  width: min(14vw, 220px);
+  border-radius: 26px;
+  box-shadow:
+    0 0 0 7px #0d1117,
+    0 40px 60px #0009;
 }
 .next {
   display: block;
@@ -1100,6 +1137,13 @@ footer {
   }
   .gal {
     height: 110vw;
+  }
+  .gal.stack .window {
+    width: 92%;
+  }
+  .gal .handset {
+    position: static;
+    width: min(60%, 300px);
   }
   .pull .round {
     right: 0;

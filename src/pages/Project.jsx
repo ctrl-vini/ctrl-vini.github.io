@@ -2,6 +2,7 @@ import Command from "../components/Command";
 import Heading from "../components/Heading";
 import Link from "../components/Link";
 import ProjectArt from "../components/ProjectArt";
+import ProjectScreens from "../components/ProjectScreens";
 import VoxelStage from "../components/VoxelStage";
 import { projects } from "../constants";
 
@@ -9,6 +10,7 @@ const Project = ({ slug }) => {
   const index = projects.findIndex((project) => project.slug === slug);
   const project = projects[index];
   const next = projects[(index + 1) % projects.length];
+  const stacked = project.preview === "window" && project.images.length > 1;
 
   return (
     <>
@@ -17,20 +19,22 @@ const Project = ({ slug }) => {
           <p className="tag">{project.tag}</p>
           <Heading as="h1" lines={[project.title]} />
           <p>{project.description}</p>
-          <div className="links">
-            {project.links.map(({ name, href }) => (
-              <a
-                className="pill"
-                key={name}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-mag="0.3"
-              >
-                <span>{name}</span>
-              </a>
-            ))}
-          </div>
+          {project.links.length > 0 && (
+            <div className="links">
+              {project.links.map(({ name, href }) => (
+                <a
+                  className="pill"
+                  key={name}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-mag="0.3"
+                >
+                  <span>{name}</span>
+                </a>
+              ))}
+            </div>
+          )}
         </div>
         <VoxelStage shape={project.shape} />
       </section>
@@ -50,8 +54,11 @@ const Project = ({ slug }) => {
           ))}
         </ul>
       </section>
-      <section className={`gal ${project.theme}`} aria-label={`Telas do ${project.title}`}>
-        <ProjectArt project={project} />
+      <section
+        className={`gal ${project.theme}${stacked ? " stack" : ""}`}
+        aria-label={`Telas do ${project.title}`}
+      >
+        {stacked ? <ProjectScreens images={project.images} /> : <ProjectArt project={project} />}
       </section>
       <Link className="next wrap" to={`/projetos/${next.slug}/`}>
         <Command>cd ../{next.slug}</Command>

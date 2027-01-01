@@ -1,7 +1,15 @@
 const ProjectArt = ({ project }) => {
   if (project.preview === "window") {
     const [image] = project.images;
-    return <img className="window" src={image.src} alt={image.alt} width="1290" height="911" />;
+    return (
+      <img
+        className="window"
+        src={image.src}
+        alt={image.alt}
+        width={image.width}
+        height={image.height}
+      />
+    );
   }
   return (
     <div className="phones">

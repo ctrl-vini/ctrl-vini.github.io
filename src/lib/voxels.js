@@ -94,7 +94,46 @@ const SPRITES = {
       "bbbbbbbbb",
     ],
   },
+  certidao: {
+    depth: () => 2,
+    rows: [
+      "bbbbbbbbb....",
+      "bbbbbbbbbb...",
+      "bbDDDDDbbbb..",
+      "bbbbbbbbbbbb.",
+      "bbDDDDDDDbbb.",
+      "bbbbbbbbbbbb.",
+      "bbDDDDDDDbbb.",
+      "bbbbbbbbbbbb.",
+      "bbDDDDbbbbbb.",
+      "bbbbbbbOOOOO.",
+      "bbbbbbOOOOWOO",
+      "bbDDbbOOOWOOO",
+      "bbbbbbOWWOOOO",
+      "bbbbbbOOWOOOO",
+      "bbbbbbbOOOOO.",
+    ],
+  },
+  capelo: {
+    depth: (c, r) => (r < 7 ? 7 : 5),
+    rows: [
+      "........b........",
+      "......bbbbb......",
+      "....bbbbbbbbb....",
+      "..bbbbbbbbbbbbb..",
+      "bbbbbbbbbbbbbbbbb",
+      "..bbbbbbbbbbbbbY.",
+      "....bbbbbbbbb..Y.",
+      "....PPbbbbbPP..Y.",
+      "....PPPPPPPPP..Y.",
+      "....PPPPPPPPP.YYY",
+      ".....PPPPPPP..YYY",
+      "..............Y.Y",
+    ],
+  },
 };
+// Cor das laterais e do verso.
+const BASE = { console: "G", pato: "Y" };
 const GLYPHS = {
   O: ["01110", "10001", "10001", "10001", "01110"],
   L: ["10000", "10000", "10000", "10000", "11111"],
@@ -132,7 +171,7 @@ function build(name) {
           has(x, y, z + 1);
         if (hidden) continue;
         const face = name === "pato" ? Math.abs(z) === half : z === half;
-        const base = name === "pato" ? "Y" : name === "celular" ? "b" : "G";
+        const base = BASE[name] ?? "b";
         const ink = face || "gGOYb".includes(c) ? c : base;
         list.push({
           x: x - (w - 1) / 2,

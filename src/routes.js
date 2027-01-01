@@ -26,6 +26,17 @@ export const routes = {
     description:
       "O aluno explica a um pato de borracha o que a placa deve fazer e recebe o código pronto para ESP32 e Arduino.",
   },
+  "/projetos/smartconv/": {
+    name: "smartconv",
+    title: "SmartCONV | Vinicius Alves",
+    description:
+      "Certidões, cadastros e documentos de convênios de prefeituras em um só lugar, com buscas automáticas em sites do governo.",
+  },
+  "/projetos/smartedu/": {
+    name: "smartedu",
+    title: "SmartEDU | Vinicius Alves",
+    description: "Gestão educacional para prefeituras, com acesso pelo computador e pelo celular.",
+  },
   "/sobre/": {
     name: "sobre",
     title: "Sobre | Vinicius Alves",
