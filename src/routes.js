@@ -32,6 +32,12 @@ export const routes = {
     description:
       "Aplicativo que aproxima clientes de mulheres empreendedoras da região, com vitrine por cidade e contato pelo WhatsApp.",
   },
+  "/projetos/acessif/": {
+    name: "acessif",
+    title: "AcessIF | Vinicius Alves",
+    description:
+      "Controle de salas e laboratórios do Instituto Federal do Ceará pelo celular, do agendamento à devolução da chave.",
+  },
   "/projetos/smartconv/": {
     name: "smartconv",
     title: "SmartCONV | Vinicius Alves",

@@ -171,13 +171,15 @@ h2 {
 .top:has(+ .una) i,
 .top:has(+ .conv) i,
 .top:has(+ .edu) i,
-.top:has(+ .delas) i {
+.top:has(+ .delas) i,
+.top:has(+ .acessif) i {
   color: inherit;
 }
 .top:has(+ .una) nav a::after,
 .top:has(+ .conv) nav a::after,
 .top:has(+ .edu) nav a::after,
-.top:has(+ .delas) nav a::after {
+.top:has(+ .delas) nav a::after,
+.top:has(+ .acessif) nav a::after {
   background: #fff;
 }
 .top nav {
@@ -514,6 +516,9 @@ h2 {
 }
 .delas {
   background: #bf3989;
+}
+.acessif {
+  background: #1b7c83;
 }
 .shot {
   position: relative;
@@ -897,6 +902,9 @@ footer {
 }
 .peek p.delas {
   background: #bf3989;
+}
+.peek p.acessif {
+  background: #1b7c83;
 }
 .peek img {
   max-width: 84%;

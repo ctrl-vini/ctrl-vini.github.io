@@ -137,6 +137,20 @@ const SPRITES = {
       "YYY............",
     ],
   },
+  chave: {
+    depth: () => 3,
+    rows: [
+      "..YYYYY............",
+      ".YYYYYYY...........",
+      "YYYY.YYYY..........",
+      "YYY...YYYYYYYYYYYY.",
+      "YY.....YYYYYYYYYYYY",
+      "YYY...YYYyyyyyyyyy.",
+      "YYYY.YYYY..YY.YY...",
+      ".YYYYYYY...YY.YY...",
+      "..yyyyy.......YY...",
+    ],
+  },
   capelo: {
     depth: (c, r) => (r < 7 ? 7 : 5),
     rows: [
@@ -156,7 +170,7 @@ const SPRITES = {
   },
 };
 // Cor das laterais e do verso.
-const BASE = { console: "G", pato: "Y", flor: "F" };
+const BASE = { console: "G", pato: "Y", flor: "F", chave: "y" };
 const GLYPHS = {
   O: ["01110", "10001", "10001", "10001", "01110"],
   L: ["10000", "10000", "10000", "10000", "11111"],

@@ -118,6 +118,53 @@ export const projects = [
     ],
   },
   {
+    slug: "acessif",
+    theme: "acessif",
+    shape: "chave",
+    title: "AcessIF",
+    tag: "App de gestão de salas",
+    description:
+      "Controle de salas e laboratórios do Instituto Federal do Ceará pelo celular, do agendamento à devolução da chave.",
+    contents: [
+      "Liderei o time e atuei no app em Flutter e na API em Django.",
+      "A pessoa aloca a sala por QR Code ou agenda por data e hora, e devolve pelo próprio app.",
+      "O app mostra quais salas estão livres ou ocupadas, reúne as alocações em um calendário e guarda o histórico.",
+    ],
+    technologies: ["Flutter", "Django"],
+    links: [],
+    preview: "phone",
+    images: [
+      {
+        src: "/assets/projects/acessif-inicio.webp",
+        alt: "Início do app AcessIF, com salas recentes e alocações",
+        width: 640,
+        height: 1422,
+        phone: true,
+      },
+      {
+        src: "/assets/projects/acessif-alocar.webp",
+        alt: "Escolha entre alocar com QR Code e agendar uma sala",
+        width: 640,
+        height: 1422,
+        phone: true,
+      },
+      {
+        src: "/assets/projects/acessif-calendario.webp",
+        alt: "Espaços disponíveis e calendário de alocações",
+        width: 640,
+        height: 1422,
+        phone: true,
+      },
+      {
+        src: "/assets/projects/acessif-espacos.webp",
+        alt: "Lista de salas com a situação de cada uma",
+        width: 640,
+        height: 1422,
+        phone: true,
+      },
+    ],
+  },
+  {
     slug: "smartconv",
     theme: "conv",
     shape: "certidao",
@@ -162,8 +209,8 @@ export const projects = [
     tag: "Sistema web e mobile para prefeituras",
     description: "Gestão educacional para prefeituras, com acesso pelo computador e pelo celular.",
     contents: [
-      "Projetei e implementei APIs REST com Django.",
-      "Desenvolvi telas web em Angular e funcionalidades mobile em Flutter.",
+      "Trabalhei em todas as frentes: app em Flutter, web em Angular e API REST em Django.",
+      "O acesso se adapta ao computador e ao celular, com cadastro próprio e entrada como visitante.",
     ],
     technologies: ["Django", "Flutter", "Angular"],
     links: [],
@@ -206,6 +253,12 @@ export const projectList = [
     slug: "conexao-delas",
   },
   {
+    title: "AcessIF",
+    about: "Gestão de salas e laboratórios",
+    stack: "Flutter, Django",
+    slug: "acessif",
+  },
+  {
     title: "SmartCONV",
     about: "Automação de convênios",
     stack: "Django, Angular, Selenium",
@@ -216,17 +269,6 @@ export const projectList = [
     about: "Gestão educacional para prefeituras",
     stack: "Django, Flutter, Angular",
     slug: "smartedu",
-  },
-  { title: "BelePass", about: "Agendamento de serviços de beleza", stack: "Flutter" },
-  {
-    title: "AcesseContábil",
-    about: "Agendamento de consultoria contábil",
-    stack: "Django, Flutter, Angular",
-  },
-  {
-    title: "AcessIF",
-    about: "Controle de acesso a salas e laboratórios",
-    stack: "Django, Flutter",
   },
 ];
 
@@ -274,7 +316,7 @@ export const experiences = [
     date: "2023 a 2025",
     contents: [
       "Desenvolvi soluções web e mobile sob medida, vendidas para empresas e prefeituras, do levantamento de requisitos ao deploy.",
-      "Publiquei aplicativos na Google Play e App Store (BelePass, AcesseContábil).",
+      "Publiquei aplicativos na Google Play e App Store.",
       "Automatizei fluxos e tarefas de UI com Selenium e PyAutoGUI (SmartCONV), que passaram a rodar sem intervenção humana.",
       "Projetei arquiteturas e implementei APIs RESTful com Django REST (Python).",
       "Implementei interfaces web com Angular (TypeScript) e funcionalidades mobile com Flutter (Dart).",
