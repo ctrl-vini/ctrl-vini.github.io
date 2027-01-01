@@ -36,6 +36,7 @@ const INK = {
   b: "#c9d1d9",
   P: "#58a6ff",
   N: "#10233f",
+  F: "#ffc2e0",
 };
 const SPRITES = {
   console: {
@@ -114,6 +115,28 @@ const SPRITES = {
       "bbbbbbbOOOOO.",
     ],
   },
+  flor: {
+    depth: () => 3,
+    rows: [
+      ".....F...F.....",
+      "..F....F....F..",
+      ".....F.F.F.....",
+      "F..F..FFF..F..F",
+      "....FFOOOFF....",
+      ".F.FF.OOO.FF.F.",
+      "....FFOOOFF....",
+      "F..F..FFF..F..F",
+      ".....F.F.F.....",
+      "..F....Y....F..",
+      ".....F.Y.F.....",
+      "......YY.......",
+      "......Y........",
+      ".....YY........",
+      "....YY.........",
+      "..YYY..........",
+      "YYY............",
+    ],
+  },
   capelo: {
     depth: (c, r) => (r < 7 ? 7 : 5),
     rows: [
@@ -133,7 +156,7 @@ const SPRITES = {
   },
 };
 // Cor das laterais e do verso.
-const BASE = { console: "G", pato: "Y" };
+const BASE = { console: "G", pato: "Y", flor: "F" };
 const GLYPHS = {
   O: ["01110", "10001", "10001", "10001", "01110"],
   L: ["10000", "10000", "10000", "10000", "11111"],

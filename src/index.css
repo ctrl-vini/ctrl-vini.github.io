@@ -170,12 +170,14 @@ h2 {
 }
 .top:has(+ .una) i,
 .top:has(+ .conv) i,
-.top:has(+ .edu) i {
+.top:has(+ .edu) i,
+.top:has(+ .delas) i {
   color: inherit;
 }
 .top:has(+ .una) nav a::after,
 .top:has(+ .conv) nav a::after,
-.top:has(+ .edu) nav a::after {
+.top:has(+ .edu) nav a::after,
+.top:has(+ .delas) nav a::after {
   background: #fff;
 }
 .top nav {
@@ -509,6 +511,9 @@ h2 {
 }
 .edu {
   background: #6639ba;
+}
+.delas {
+  background: #bf3989;
 }
 .shot {
   position: relative;
@@ -890,6 +895,9 @@ footer {
 .peek p.edu {
   background: #6639ba;
 }
+.peek p.delas {
+  background: #bf3989;
+}
 .peek img {
   max-width: 84%;
   max-height: 250px;
@@ -986,6 +994,18 @@ footer {
   box-shadow:
     0 0 0 7px #0d1117,
     0 40px 60px #0009;
+}
+.gal.row {
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 270px));
+  justify-content: center;
+  gap: clamp(24px, 3.4vw, 56px);
+  padding: clamp(80px, 9vw, 140px) var(--g);
+}
+.gal.row .handset {
+  position: static;
+  width: 100%;
 }
 .next {
   display: block;
@@ -1144,6 +1164,12 @@ footer {
   .gal .handset {
     position: static;
     width: min(60%, 300px);
+  }
+  .gal.row {
+    grid-template-columns: repeat(2, minmax(0, 270px));
+  }
+  .gal.row .handset {
+    border-radius: 20px;
   }
   .pull .round {
     right: 0;

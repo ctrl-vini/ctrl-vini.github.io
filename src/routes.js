@@ -26,6 +26,12 @@ export const routes = {
     description:
       "O aluno explica a um pato de borracha o que a placa deve fazer e recebe o código pronto para ESP32 e Arduino.",
   },
+  "/projetos/conexao-delas/": {
+    name: "conexao-delas",
+    title: "Conexão Delas | Vinicius Alves",
+    description:
+      "Aplicativo que aproxima clientes de mulheres empreendedoras da região, com vitrine por cidade e contato pelo WhatsApp.",
+  },
   "/projetos/smartconv/": {
     name: "smartconv",
     title: "SmartCONV | Vinicius Alves",

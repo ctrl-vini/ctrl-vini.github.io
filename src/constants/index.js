@@ -71,6 +71,53 @@ export const projects = [
     ],
   },
   {
+    slug: "conexao-delas",
+    theme: "delas",
+    shape: "flor",
+    title: "Conexão Delas",
+    tag: "App de empreendedorismo feminino",
+    description:
+      "Aproxima clientes de mulheres empreendedoras da região, com vitrine por cidade, galeria de fotos e contato direto pelo WhatsApp.",
+    contents: [
+      "Desenvolvi o aplicativo em Flutter e a API REST em Django, com PostgreSQL.",
+      "São quatro perfis de acesso, cada um com suas telas: cliente, empreendedora, colaboradora e administradora.",
+      "A empreendedora se cadastra em três etapas e só aparece na vitrine depois que a equipe aprova o perfil.",
+    ],
+    technologies: ["Flutter", "Django REST", "PostgreSQL"],
+    links: [],
+    preview: "phone",
+    images: [
+      {
+        src: "/assets/projects/conexao-delas-vitrine.webp",
+        alt: "Vitrine do app Conexão Delas, com negócios por cidade",
+        width: 573,
+        height: 1280,
+        phone: true,
+      },
+      {
+        src: "/assets/projects/conexao-delas-perfil.webp",
+        alt: "Perfil de um negócio no app Conexão Delas",
+        width: 640,
+        height: 1428,
+        phone: true,
+      },
+      {
+        src: "/assets/projects/conexao-delas-servico.webp",
+        alt: "Última etapa do cadastro de empreendedora",
+        width: 640,
+        height: 1428,
+        phone: true,
+      },
+      {
+        src: "/assets/projects/conexao-delas-acesso.webp",
+        alt: "Tela de acesso do app Conexão Delas",
+        width: 640,
+        height: 1428,
+        phone: true,
+      },
+    ],
+  },
+  {
     slug: "smartconv",
     theme: "conv",
     shape: "certidao",
@@ -151,6 +198,12 @@ export const projectList = [
     about: "Código para ESP32 e Arduino",
     stack: "Python, FastAPI, Ollama",
     slug: "duckoder",
+  },
+  {
+    title: "Conexão Delas",
+    about: "Vitrine de empreendedoras",
+    stack: "Flutter, Django, PostgreSQL",
+    slug: "conexao-delas",
   },
   {
     title: "SmartCONV",
