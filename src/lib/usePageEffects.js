@@ -49,7 +49,7 @@ function animate(root) {
   each(".window", (el) => {
     const inGallery = Boolean(el.closest(".gal"));
     gsap.from(el, {
-      x: inGallery ? 0 : 160,
+      x: inGallery ? 0 : -160,
       y: inGallery ? 120 : 0,
       scrollTrigger: scrub(el, "top bottom", "top 20%"),
     });

@@ -45,7 +45,7 @@ const Intro = () => (
     <div className="side">
       <p>
         Hoje sou responsável técnico pelo Gestão UNA, liderando um time de cerca de 5 pessoas, do
-        código à publicação nas lojas.
+        código à publicação na Google Play.
       </p>
       <Link className="round" to="/sobre/" data-mag="0.5" data-drift="-90">
         <span>Sobre mim</span>

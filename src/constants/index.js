@@ -80,11 +80,15 @@ export const projectList = [
     stack: "Python, FastAPI, Ollama",
     slug: "duckoder",
   },
-  { title: "SmartEDU", about: "Gestão educacional", stack: "Instituto Iracema" },
-  { title: "SmartCONV", about: "Automação de convênios", stack: "Selenium, PyAutoGUI" },
-  { title: "BelePass", about: "App na Google Play e App Store", stack: "Instituto Iracema" },
-  { title: "AcesseContábil", about: "App na Google Play e App Store", stack: "Instituto Iracema" },
-  { title: "AcessIF", about: "Projeto do Instituto Iracema", stack: "Instituto Iracema" },
+  { title: "SmartEDU", about: "Gestão educacional para prefeituras", stack: "Django, Flutter, Angular" },
+  { title: "SmartCONV", about: "Automação de convênios", stack: "Django, Angular, Selenium" },
+  { title: "BelePass", about: "Agendamento de serviços de beleza", stack: "Flutter" },
+  {
+    title: "AcesseContábil",
+    about: "Agendamento de consultoria contábil",
+    stack: "Django, Flutter, Angular",
+  },
+  { title: "AcessIF", about: "Controle de acesso a salas e laboratórios", stack: "Django, Flutter" },
 ];
 
 // `ref` é o rótulo no git log e `branch` desenha a experiência fora da linha principal.
@@ -100,7 +104,7 @@ export const experiences = [
     contents: [
       "Sou o responsável técnico pelo aplicativo Flutter (Android e iOS) do ecossistema Gestão Una / TonôMEI, plataforma SaaS multi-tenant para MEI, em Clean Architecture modular com BLoC/Cubit.",
       "Automatizei o pipeline de release com GitHub Actions e Fastlane, com build assinado, versionamento automático e envio para TestFlight e Google Play.",
-      "Liderei um time de cerca de 5 pessoas, com mentoria, code reviews e runbooks técnicos.",
+      "Lidero um time de cerca de 5 pessoas, com mentoria, code reviews e runbooks técnicos.",
       "Escrevi testes unitários e de widget em Flutter, executados no CI/CD.",
       "Conduzi a publicação na Google Play e a preparação para a App Store, com certificados da Apple, service account do Google Play e gestão de credenciais em Secrets.",
       "Contribuí com o desenvolvimento das APIs REST em Java 21 / Spring Boot, com multitenancy por schema, autenticação JWT e migrações Flyway sobre PostgreSQL.",
@@ -178,7 +182,7 @@ export const tools = [
   [
     { name: "React", icon: "react" },
     { name: "Django", icon: "django" },
-    { name: "Node", icon: "node" },
+    { name: "Angular", icon: "angular" },
     { name: "Git", icon: "git" },
     { name: "Xcode", icon: "xcode" },
     { name: "JavaScript", icon: "javascript" },
