@@ -28,7 +28,7 @@ Ele contém informações sobre mim, meus projetos, experiências e formas de co
 ## 🌐 Acesse Online
 
 Você pode visualizar o portfólio acessando:  
-👉 **[https://ctrl-vini.github.io](https://ctrl-vini.github.io)**
+👉 **[https://ctrlvini.dev](https://ctrlvini.dev)**
 
 ---
 

@@ -1,5 +1,5 @@
 // Usado pelo roteador e pelo build, que gera um HTML com título e descrição por página.
-export const SITE = "https://ctrl-vini.github.io";
+export const SITE = "https://ctrlvini.dev";
 
 export const routes = {
   "/": {
